@@ -1,19 +1,70 @@
-<h1 align="center">Hi 👋, I'm Saujanya Tripathi</h1>
-<h3 align="center">A passionate fullstack developer and Data Science Enthusiast</h3>
+# Hi, I'm Saujanya Tripathi 👋
 
-- 🔭 I’m currently working on **LLM Code Generator using Yi-coder-9b**
+### Data Scientist | Python | SQL | Machine Learning | Data Analytics
 
-- 🌱 I’m currently learning **React.js Flask TensorFlow Machine Learning with Python Full-Stack Web Development AI/LLM Development**
+I’m interested in using data, statistics, and machine learning to solve practical problems and turn complex datasets into useful insights. My GitHub brings together work across data science, analytics, AI/LLM applications, computer vision, dashboards, and software development.
 
-- 👯 I’m looking to collaborate on **Improving and scaling the LLM Code Generator, integrating better model inference techniques, and optimizing backend performance.**
+I’m currently refreshing my core data science foundations and strengthening my portfolio through practical, well-documented projects.
 
-- 💬 Ask me about **Machine Learing,Genrative AI,Blockchain**
+- 🔭 **Building and improving:** machine learning projects, data analysis workflows, and AI-powered applications.
+- 🌱 **Currently revising:** Python, SQL, statistics, probability, Pandas, NumPy, exploratory data analysis, and model evaluation.
+- 🧠 **Areas of interest:** predictive modelling, anomaly detection, business analytics, NLP, generative AI, and computer vision.
+- 🤝 **Open to:** data science collaboration, practical projects, and relevant opportunities.
 
-- 📫 How to reach me **saujnayatripathi11623@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Featured projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+| Project | Focus |
+| --- | --- |
+| [Credit Card Fraud Detection](https://github.com/Sadhu-07/Credit-card-fruad-detection-using-ML) | Fraud detection and imbalanced classification |
+| [Food Delivery Time Prediction](https://github.com/Sadhu-07/Food_Delivery_time_Prediction) | Predictive modelling and regression |
+| [Stock Market Anomaly Detection](https://github.com/Sadhu-07/Stock_Market_Anomaly_Detection) | Statistical and machine-learning anomaly detection |
+| [Zomato Power BI Dashboard](https://github.com/Sadhu-07/Zomato-PowerBI) | Restaurant data analysis and business intelligence |
+| [Formula 1 Dashboard](https://github.com/Sadhu-07/Formula-1-Dashboard) | Sports data analysis and performance visualisation |
+| [Syntax Sage](https://github.com/Sadhu-07/Syntax_Sage) | LLM-powered code-generation application |
+| [AlgoBot](https://github.com/Sadhu-07/AlgoBot) | Algorithmic trading, forecasting, and text analysis |
+| [OpenCV](https://github.com/Sadhu-07/opencv) | Computer vision experiments |
+
+## Technical skills and tools
+
+I have worked with or explored the technologies below across projects and learning. The depth of experience varies by tool; individual repositories show the specific stack used in each project.
+
+### Data science, analytics, and machine learning
+- **Languages:** Python, R, SQL
+- **Data manipulation:** Pandas, NumPy
+- **Visualisation:** Matplotlib, Seaborn, Power BI, D3.js
+- **Machine learning:** Scikit-learn, TensorFlow, PyTorch
+- **Focus areas:** data cleaning, exploratory data analysis, statistical analysis, predictive modelling, classification, regression, anomaly detection, NLP, and model evaluation
+
+### Programming languages
+- Python, R, SQL, Java, JavaScript, TypeScript, C, C++, PHP, Scala, Bash
+
+### AI, computer vision, and development
+- OpenCV, generative AI / LLM applications
+- Flask, Django, React, Next.js, Vue.js
+- Node.js, Express.js, HTML, CSS, Tailwind CSS
+
+### Databases, cloud, and developer tools
+- MySQL, PostgreSQL, MongoDB, Firebase
+- Microsoft Azure, Docker, Kubernetes, Linux
+- Git, GitHub, Postman, Framer
+
+---
+
+## What I'm focusing on now
+
+- Strengthening Python, SQL, probability, and statistics.
+- Practising data cleaning, EDA, and feature engineering.
+- Building and evaluating reliable machine-learning models.
+- Improving project structure, reproducibility, and documentation.
+- Communicating technical findings through clear visualisations and business insights.
+
+## Let's connect
+
+- **GitHub:** [github.com/Sadhu-07](https://github.com/Sadhu-07)
+- **Email:** [saujanyatripathi11623@gmail.com](mailto:saujanyatripathi11623@gmail.com)
+
+---
+
+*Learn continuously. Build thoughtfully. Use data to solve real problems.*
